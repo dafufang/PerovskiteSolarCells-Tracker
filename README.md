@@ -1,4 +1,4 @@
-# PSC Experiment Tracker — 钙钛矿光伏实验数据库
+# PSC Experiment Tracker — 钙钛矿光伏实验数据库(Codebuddy完成全部开发)
 
 **访问地址**: http://localhost:5175
 
